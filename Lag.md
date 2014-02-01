@@ -10,13 +10,13 @@ First of all AsyncWorldEdit does not re-implement WorldEdit it uses only WorldEd
 
 # Server side lag
 Your server might lag (when using AWE) mainly because of:
-# To high _blocks_ (or _blocks-vip_) value
-# To low _interval_ value
-# Connection to slow
-# Not enough RAM
-# To slow CPU (Physics freeze)
-# Block loggers
-# Block access controllers
+1. To high _blocks_ (or _blocks-vip_) value
+1. To low _interval_ value
+1. Connection to slow
+1. Not enough RAM
+1. To slow CPU (Physics freeze)
+1. Block loggers
+1. Block access controllers
 
 ## To high _blocks_ (or _blocks-vip_) value
 Each time AWE performs an block placing operation it places a certain amount of blocks (_blocks_ + _blocks-vip_). If this value is to large the server spends to much time at placing blocks (sending to clients, saving to disks etc.). To eliminate lag caused by to many blocks changed in a package you should lower the _blocks_ and _blocks-vip_ values.
