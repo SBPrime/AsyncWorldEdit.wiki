@@ -12,7 +12,11 @@ To install the plugin simply follow those steps:
 1. restart server or do **/AWE reload**
 
 # Download
-Migrating to GitHub, stay toned!
+Check the [https://github.com/SBPrime/AsyncWorldEdit/releases](release) page.
+
+# Auto updates
+
+This plugin does not provide auto update feature it only nags the server owner's when there's an update. To disable this feature set **checkVersion** to _false_ in the config. Alternatively you can remove the **AWE.admin.version** permission node if you don't want to receive update information.
 
 # I'm still experiencing lag! (RC3)
 [Read](https://github.com/SBPrime/AsyncWorldEdit/wiki/Lag/)
