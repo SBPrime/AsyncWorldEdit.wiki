@@ -32,7 +32,7 @@ My plugin hooks into WorldEdit's session factory, many other plugins do the same
 [[http://dev.bukkit.org/server-mods/async_worldedit/pages/permissions/|Permissions page]]
 
 # Configuration
-[[http://dev.bukkit.org/server-mods/async_worldedit/pages/configuration/|Configuration page]]
+[Configuration page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Configuration)
 
 # Planned Features
 [[http://dev.bukkit.org/bukkit-mods/async_worldedit/pages/planned-features/|Planned Features page]]
