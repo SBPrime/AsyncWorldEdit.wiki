@@ -15,7 +15,7 @@ To install the plugin simply follow those steps:
 Migrating to GitHub, stay toned!
 
 # I'm still experiencing lag! (RC3)
-[[http://dev.bukkit.org/bukkit-plugins/async_worldedit/pages/lag/|Read]]
+[Read](https://github.com/SBPrime/AsyncWorldEdit/wiki/Lag/)
 
 # Block loggers & Block access control (since RC2)
 The enables logging of blocks placed by WorldEdit and can enforce block access. This is done using a special plugin called [BlocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/). To enable block logging (or block access control) you need to enable it in AWE config. This feature requires you to download, install and configure [BlocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/) and then install any of the supported block loggers (access controllers).  
@@ -26,16 +26,13 @@ New loggers and new access control plugins are going to by added directly to Blo
 My plugin hooks into WorldEdit's session factory, many other plugins do the same (mainly block loggers). The difference between my and other plugins is that my plugin makes sure its attached to WorldEdit's session factory. Since WorldEdit allows only one plugin to provide a session factory plugins that ust this feature of WorldEdit are in conflict and (probably) wont work properly. If you have a plugin that stopped working after installing AsyncWorldEdit and the plugin uses WorldEdit in some way send me a PM with the plugin name and version, I'll try to add a workaround into my plugin.
 
 # Commands
-[[http://dev.bukkit.org/server-mods/async_worldedit/pages/commands/|Commands page]]
+[Commands page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Commands)
 
 # Permissions
-[[http://dev.bukkit.org/server-mods/async_worldedit/pages/permissions/|Permissions page]]
+[Permissions page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Permissions)
 
 # Configuration
 [Configuration page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Configuration)
-
-# Planned Features
-[[http://dev.bukkit.org/bukkit-mods/async_worldedit/pages/planned-features/|Planned Features page]]
 
 # Dependencies
 This plugin depends on:
