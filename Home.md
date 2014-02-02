@@ -12,7 +12,7 @@ To install the plugin simply follow those steps:
 1. restart server or do **/AWE reload**
 
 # Download
-Check the [https://github.com/SBPrime/AsyncWorldEdit/releases](release) page.
+Check the [release](https://github.com/SBPrime/AsyncWorldEdit/releases) page.
 
 # Auto updates
 
