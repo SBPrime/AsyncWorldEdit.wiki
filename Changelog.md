@@ -1,5 +1,7 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit/wiki)
 
+* 1.0 RC7a
+ * Migrated to GitHub API for version checking
 * 1.0 RC7
  * Added talkative switch in configuration
  * Fixed clipboard properties not updating
