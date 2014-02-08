@@ -70,3 +70,10 @@ Finally I would like to thank all the people that helped me with the plugin:
 * Also I would like to thank **Lukeer31** for throwing ideas for new features and testing the plugin...
 * Finall I would like to thank **Phudster** and **Magic** for checking the project documentation
 * I would also like to thank many other people that send me feedback on the plugin
+
+#Donate
+**Programmer:** "an organism that turns caffeine and pizza into software". 
+
+If you like you can buy me a pizza ;)
+
+[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?business=SB_Prime%40poczta.onet.pl&cmd=_donations&lc=US&item_name=AsyncWorldEdit&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&rm=1&no_shipping=1&currency_code=USD)
