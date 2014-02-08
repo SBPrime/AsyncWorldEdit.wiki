@@ -1,5 +1,11 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit/wiki)
 
+* 1.0
+ * New better synced blocks get
+ * Added async regen command
+ * Fixed cuboid clipboard size set
+ * Fixed version checking
+ * Changed worldedit hook
 * 1.0 RC7a
  * Migrated to GitHub API for version checking
 * 1.0 RC7
