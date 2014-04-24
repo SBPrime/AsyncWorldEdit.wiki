@@ -6,7 +6,7 @@ To install the plugin simply follow those steps:
 
 1. download and install [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)
 1. download the [plugin](http://dev.bukkit.org/server-mods/async_worldedit/files/)
-1. to enable blocks loggin and blocks access control download [BlocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/) (since 1.0RC-2)
+1. to enable blocks loggin and blocks access control download [BlocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/)
 1. restart server
 1. edit the config file
 1. restart server or do **/AWE reload**
@@ -18,10 +18,10 @@ Check the [release](https://github.com/SBPrime/AsyncWorldEdit/releases) page.
 
 This plugin does not provide auto update feature it only nags the server owner's when there's an update. To disable this feature set **checkVersion** to _false_ in the config. Alternatively you can remove the **AWE.admin.version** permission node if you don't want to receive update information.
 
-# I'm still experiencing lag! (RC3)
+# I'm still experiencing lag!
 [Read](https://github.com/SBPrime/AsyncWorldEdit/wiki/Lag/)
 
-# Block loggers & Block access control (since RC2)
+# Block loggers & Block access control
 The enables logging of blocks placed by WorldEdit and can enforce block access. This is done using a special plugin called [BlocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/). To enable block logging (or block access control) you need to enable it in AWE config. This feature requires you to download, install and configure [BlocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/) and then install any of the supported block loggers (access controllers).  
 
 New loggers and new access control plugins are going to by added directly to BlocksHub plugin.
@@ -43,7 +43,7 @@ This plugin depends on:
 * **[WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)**
 
 BlocksHub - block login and blocks access
-* **[BlocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/)**  (in RC2)
+* **[BlocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/)**
 
 Other optional dependencies:
 * **[PlotMe](http://dev.bukkit.org/bukkit-plugins/plotme/)**
