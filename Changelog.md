@@ -1,5 +1,7 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit/wiki)
-
+* 1.2
+ * Fixed mask bug
+ * Added configuration option for disabling outputting BarAPI messages
 * 1.1 
  * Updated wrapper classes to WorldEdit 5.6
  * Changed how the message about the AWE global queue limit reached is displayed
