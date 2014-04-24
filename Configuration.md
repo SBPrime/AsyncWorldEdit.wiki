@@ -16,6 +16,8 @@ This section contains the list of WorldEdit functions that are handled by AsyncW
 # Other
 * **version** - current config version, do not change
 * **checkVersion** - disable or enable checking if you are running the latest version
+* **allowMetrics** - allow metrics sending to MCStats
+* **use-barapi** - Use the BarAPI to display the progress
 * **defaultOn** - the default mode of AWE plugin. If this is set to false AWE will by off for players until he/she executes the **toggle on** command.
 * **plotMeFixEnabled** - enable or disable the plotme mask fix
 * **physicsFreez** - enable the physics freeze when placing blocks (only in the edited area). Stops blocks from falling and liquids from flowing
@@ -38,6 +40,8 @@ This section contains the list of WorldEdit functions that are handled by AsyncW
         queue-limit-soft: 250000
         queue-max-size: 1000000
       checkVersion: true
+      allowMetrics: true
+      use-barapi: true
       defaultOn: true
       physicsFreez: true
       plotMeFixEnabled: true
