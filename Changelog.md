@@ -1,4 +1,6 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit/wiki)
+* 1.3
+ * Changed how asynchronous block get works, fixes the invalid chunk state problem
 * 1.2
  * Fixed mask bug
  * Added configuration option for disabling outputting BarAPI messages
