@@ -1,4 +1,9 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit/wiki)
+## AsyncWorldEdit 2.x
+* 2.0-RC1
+ * Moved to new WorldEdit API.
+ * Added support for UUIDS
+## AsyncWorldEdit 1.x
 * 1.3
  * Changed how asynchronous block get works, fixes the invalid chunk state problem
 * 1.2
@@ -54,6 +59,7 @@
  * Extracted blocks loggers and block access control to [blocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/)
 * 1.0 RC1
  * Fixed connection timeout handling when unable to check AWE version
+## AsyncWorldEdit beta 0.x
 * beta 0.5
  * Fixed world edit mask handling
  * Added plotme bug workaround
