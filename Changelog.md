@@ -5,6 +5,8 @@
  * Added support for UUIDS
 
 ## AsyncWorldEdit 1.x
+* 1.4
+ * Fixed tree/forest generation crashing the server
 * 1.3
  * Changed how asynchronous block get works, fixes the invalid chunk state problem
 * 1.2
