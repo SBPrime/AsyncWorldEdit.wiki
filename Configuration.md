@@ -4,8 +4,10 @@
 This section contains parameters for configuring the block placer.
 * **interval** - number of ticks to wait between block drawing runs (for current bukkit version 1 tick = 1/20s)
 * **talk-interval** - how often the player should be informed of block placing progress (time in ticks = talk-interval * interval)
-* **blocks** - number of blocks placed in each drawing package
+* **blocks** - number of blocks placed in each drawing package, use -1 for no limit
 * **blocks-vip** - number of blocks placed in each drawing packages for users with the permission: "AWE.user.vip-queue"
+* **time** - Maximum number of miliseconds spend on placing blocks, use -1 for no limit
+* **time-vip** - Additional time to spend on placink blocks for users with the permission AWE.user.vip-queue
 * **queue-limit-hard** - maximum number of blocks the player can queue. After this limit is reached the player can't draw blocks (until the queue size drops below **queue-limit-soft**).
 * **queue-limit-soft** - the size the queue needs to drop below to allow player to draw blocks after reaching the **queue-limit-hard**.
 * **queue-max-size** - maximum number of entries in AWE queue.
@@ -36,6 +38,8 @@ This section contains the list of WorldEdit functions that are handled by AsyncW
         talk-interval: 10
         blocks: 1000
         blocks-vip: 1000
+        time: 20
+        time-vip: 10
         queue-limit-hard: 500000
         queue-limit-soft: 250000
         queue-max-size: 1000000
@@ -79,3 +83,9 @@ This section contains the list of WorldEdit functions that are handled by AsyncW
         - deformRegion
         - hollowOutRegion
         - paste
+        - copy
+        - regenerate
+        - center
+        - drawLine
+        - drawSpline
+        - makeBiomeShape
