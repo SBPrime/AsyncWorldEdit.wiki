@@ -5,6 +5,9 @@
  * Added support for UUIDS
 
 ## AsyncWorldEdit 1.x
+* 1.5
+ * Fixed blocks get task not stopping correctly
+ * Fixed clipboard operations ignoring async off state.
 * 1.4
  * Fixed tree/forest generation crashing the server
 * 1.3
