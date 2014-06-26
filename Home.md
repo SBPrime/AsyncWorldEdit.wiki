@@ -6,6 +6,8 @@ To install the plugin simply follow those steps:
 
 1. download and install [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)
 1. download the [plugin](http://dev.bukkit.org/server-mods/async_worldedit/files/)
+ * If you are using WorldEdit 5.x you need to get AsyncWorldEdit 1.x
+ * If you are using WorldEdit 6.x (nightly builds) you need to get AsyncWorldEdit 2.x
 1. to enable blocks loggin and blocks access control download [BlocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/)
 1. restart server
 1. edit the config file
