@@ -31,6 +31,9 @@ New loggers and new access control plugins are going to by added directly to Blo
 # Plugin X stopped working after installing AWE
 My plugin hooks into WorldEdit's session factory, many other plugins do the same (mainly block loggers). The difference between my and other plugins is that my plugin makes sure its attached to WorldEdit's session factory. Since WorldEdit allows only one plugin to provide a session factory plugins that ust this feature of WorldEdit are in conflict and (probably) wont work properly. If you have a plugin that stopped working after installing AsyncWorldEdit and the plugin uses WorldEdit in some way send me a PM with the plugin name and version, I'll try to add a workaround into my plugin.
 
+# Plugin API
+Full API is on my todo list. For now you can send me feature requests and suggestions in this [github issue](https://github.com/SBPrime/AsyncWorldEdit/issues/29).
+
 # Commands
 [Commands page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Commands)
 
