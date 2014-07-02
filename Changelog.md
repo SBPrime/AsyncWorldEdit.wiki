@@ -1,5 +1,20 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit/wiki)
 ## AsyncWorldEdit 2.x
+* 2.0-RC3
+ * Mask handling refactoring, removed code that is not required in WorldEdit 6.0
+ * Fixed brushes ignoring masks
+* 2.0-RC2
+ * Added dynamic block placing speed
+ * Added maximum time for placing speed
+ * Added filtering blocks before placing (do not place same blocks)
+ * Added special injector for Clipboard commands
+ * Added asynced copy command (automatically adds cut)
+ * Added special wait for mutex to AsyncEditSession, it is required to allow 2 or more stage operations (for example: cut = copy + set(0))
+ * Fixed tree/forest crashing the server
+ * Fixed injected blocks placed in async thread
+ * Fixed paste not saving to undo
+ * Fixed world regenerate not working in async
+ * Fixed clipboard operations ignoring toggle and disable from config
 * 2.0-RC1
  * Moved to new WorldEdit API.
  * Added support for UUIDS
