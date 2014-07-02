@@ -24,7 +24,7 @@ This plugin does not provide auto update feature it only nags the server owner's
 [Read](https://github.com/SBPrime/AsyncWorldEdit/wiki/Lag/)
 
 # Block loggers & Block access control
-The enables logging of blocks placed by WorldEdit and can enforce block access. This is done using a special plugin called [BlocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/). To enable block logging (or block access control) you need to enable it in AWE config. This feature requires you to download, install and configure [BlocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/) and then install any of the supported block loggers (access controllers).  
+The enables logging of blocks placed by WorldEdit and can enforce block access. This is done using a special plugin called [BlocksHub](https://github.com/SBPrime/BlocksHub/wiki). To enable block logging (or block access control) you need to enable it in AWE config. This feature requires you to download, install and configure [BlocksHub](https://github.com/SBPrime/BlocksHub/wiki) and then install any of the supported block loggers (access controllers).  
 
 New loggers and new access control plugins are going to by added directly to BlocksHub plugin.
 
@@ -48,7 +48,7 @@ This plugin depends on:
 * **[WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)**
 
 BlocksHub - block login and blocks access
-* **[BlocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/)**
+* **[BlocksHub](https://github.com/SBPrime/BlocksHub/wiki)**
 
 Other optional dependencies:
 * **[PlotMe](http://dev.bukkit.org/bukkit-plugins/plotme/)**
