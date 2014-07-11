@@ -1,5 +1,12 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit/wiki)
 ## AsyncWorldEdit 2.x
+* 2.0-RC4
+ * Updated to WorldEdit 3205-765d987 (tested on WorldEdit up to 3221-91d3292)
+ * Use local player list instead of the server list
+ * Code cleanup and refactoring
+ * Changed how progress bar works
+ * Added ThreadSafeEditSession (obtainable from AsyncEditSessionFactory)
+ * Added "PerformAsAsyncJob" function to BlockPlacer
 * 2.0-RC3
  * Mask handling refactoring, removed code that is not required in WorldEdit 6.0
  * Fixed brushes ignoring masks
