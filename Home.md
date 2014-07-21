@@ -57,7 +57,7 @@ Other optional dependencies:
 # Like it? Test it!
 If you are interested in this plugin you can test it on Kyle's server:
 
-[![MC.DEADX.NET](http://dev.bukkit.org/media/images/65/319/constantcreative_3.gif)](http://mc.deadx.net)
+[![MC.DEADX.NET](http://static.planetminecraft.com/files/banner/331230_3.gif)](http://mc.deadx.net)
 MC.DEADX.NET
 
 # MCStats
