@@ -1,6 +1,4 @@
 # The AsyncWorldEdit
-# ------------------
-
 ## I. Main license:
 
 AsyncWorldEdit a performance improvement plugin for Minecraft WorldEdit plugin.
@@ -74,8 +72,6 @@ authors and contributors and should not be interpreted as representing official 
 either expressed or implied, of anybody else.
 
 # The AsyncWorldEdit Injector
-# ---------------------------
-
 ## I. Main license:
 
 AsyncWorldEdit a performance improvement plugin for Minecraft WorldEdit plugin.
