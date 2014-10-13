@@ -28,12 +28,15 @@ This section contains the list of WorldEdit functions that are handled by AsyncW
 * **maxJobs** - maximum number of jobs the player can queue
 * **cleanOnLogout** - enable or disable auto cancelation of loging out player
 * **defaultMode** - the default mode of AWE plugin (_on_ or _off_). If this is set to _off_ AWE will by off for players until he/she executes the **toggle on** command.
+
 ## Renderer
 * **blocks** - number of blocks placed in each drawing package, use -1 for no limit
 * **time** - Maximum number of miliseconds spend on placing blocks, use -1 for no limit
+
 ##Queue
 * **limit-hard** - maximum number of blocks the player can queue. After this limit is reached the player can't draw blocks (until the queue size drops below **queue-limit-soft**).
 * **limit-soft** - the size the queue needs to drop below to allow player to draw blocks after reaching the **queue-limit-hard**.
+
 ##Messages
 * **progress-bar** - Use the BarAPI to display the progress
 * **progress-chat** - Send text progress messages
