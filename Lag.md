@@ -67,3 +67,4 @@ Although your server may not experience TPS drop your players might experience c
 1. Disable block access control (_checkAccess_)
 1. Try to get more free memory on the server (either by disabling features or by adding more RAM)
 1. Get a faster CPU
+1. Get a faster disk (SSD or RAID)
