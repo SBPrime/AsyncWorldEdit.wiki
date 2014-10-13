@@ -15,6 +15,12 @@
  * Removed metrics opt out from main configuration file (uses global opt out instead)
  * Changed how configuration reload works (it no longer clears all the queued jobs).
  * Some code cleanup
+## AsyncWorldEdit 2.0-RC
+* 2.0-RC5
+ * Updated to WorldEdit 3289-d8622fb 
+ * Use new Operations-Extent API instead of asyncing EditSession operations
+ * Added few operations that ware not asynced
+ * Updated the enabled operations list in the config file
 * 2.0-RC4
  * Updated to WorldEdit 3205-765d987 (tested on WorldEdit up to 3221-91d3292)
  * Use local player list instead of the server list
