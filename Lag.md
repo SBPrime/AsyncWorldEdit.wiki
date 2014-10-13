@@ -9,13 +9,14 @@ First of all AsyncWorldEdit does not re-implement WorldEdit it uses only WorldEd
 
 # Server side lag
 Your server might lag (when using AWE) mainly because of:
+
 1. To high _blocks_ (or _blocks-vip_) value
 1. To low _interval_ value
 1. Connection to slow
 1. Not enough RAM
 1. To slow CPU (Physics freeze)
 1. Block loggers
-1. Block access controllers
+1. Block access controller
 
 ## To high _blocks_ (or _blocks-vip_) value
 Each time AWE performs an block placing operation it places a certain amount of blocks (_blocks_ + _blocks-vip_). If this value is to large the server spends to much time at placing blocks (sending to clients, saving to disks etc.). To eliminate lag caused by to many blocks changed in a package you should lower the _blocks_ and _blocks-vip_ values.
@@ -46,7 +47,7 @@ There are few thing you can do:
 Physics freeze is an feature that allows you to make your WorldEdit operations more clean. It is mostly useful when editing falling blocks (sand, gravel) or liquids (lava, water). Physics freeze stops the blocks physics until all adjacent blocks are placed. This feature requires additional amounts of memory and cpu power. If your server is lagging because of low memory or high cpu usage and you don't mind making a mess when editing liquids you should disable this (_physicsFreez_ in config). Although this feature is not mandatory I recommend that you don't disable it. If the cause of lag is low memory you should consider lowering the _queue-limit-hard_, _queue-limit-soft_ and _queue-max-size_. Or simply try to get more free memory on the server.
 
 ## Block loggers
-The block logging is handled through my other plugin [BlocksHub](http://dev.bukkit.org/bukkit-plugins/blockshub/). Through it all block place events are forwarded to block logger plugins. All block logger plugins need to store the block place/destroy data on the disk and this can take time. If you are making large edits and you have set a high _blocks_ value and low _interval_ value the block logger plugin might receive large amounts of data thet it needs to store. When enabling block logging you can check who placed a block using WorldEdit but at a price of increasing the time it takes to place a single block. This is not an issue when you edit small amount's of blocks but can increase significantly the time it takes AWE to place the blocks package. 
+The block logging is handled through my other plugin [BlocksHub](https://github.com/SBPrime/BlocksHub/wiki/). Through it all block place events are forwarded to block logger plugins. All block logger plugins need to store the block place/destroy data on the disk and this can take time. If you are making large edits and you have set a high _blocks_ value and low _interval_ value the block logger plugin might receive large amounts of data thet it needs to store. When enabling block logging you can check who placed a block using WorldEdit but at a price of increasing the time it takes to place a single block. This is not an issue when you edit small amount's of blocks but can increase significantly the time it takes AWE to place the blocks package. 
 
 If you are lagging because of the block logger feature you might consider disabling it if you don't need to know who did a WorldEdit operation (WorldEdit available only for staff, players can use WorldEdit only on there plots etc.). But if you require to know who did a certain WorldEdit operation and this lags your server you should consider lowering the _blocks_ (and _blocks-vip_) value or/and increasing the _interval_ value. In general increasing the _interval_ value is a better option if your server lags because of disk access issues.
 
