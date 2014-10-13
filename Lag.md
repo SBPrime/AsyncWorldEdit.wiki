@@ -3,8 +3,7 @@
 First of all AsyncWorldEdit does not re-implement WorldEdit it uses only WorldEdit API and WorldEdit classes. There fore it was impossible (at the moment) to make all the WorldEdit operations lag safe. In addition the amount of available time caused that not all WorldEdit operations got asynced.
 
 # Whats not asynced? 
-* Chunk regen - uses native bukkit API, cant hook into this,
-* Copy operation - no way to hook in to this atm,
+* Chunk regen - uses native bukkit API, can't hook into this (AWE only limits the number of regenerated chunks per run),
 * All the clipboard manipulation functions (rotate, flip, etc.) - moved to planed features
 * Loading saving schematics (pasting is async!) - moved to planed features
 
