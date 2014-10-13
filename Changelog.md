@@ -15,6 +15,7 @@
  * Removed metrics opt out from main configuration file (uses global opt out instead)
  * Changed how configuration reload works (it no longer clears all the queued jobs).
  * Some code cleanup
+
 ## AsyncWorldEdit 2.0-RC
 * 2.0-RC5
  * Updated to WorldEdit 3289-d8622fb 
