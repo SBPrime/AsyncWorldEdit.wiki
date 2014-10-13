@@ -45,7 +45,7 @@ Full API is on my todo list. For now you can send me feature requests and sugges
 # Configuration
 [Configuration page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Configuration)
 
-[Configuration page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Configuration-%28old-up-to-2.0-RC5%29)
+[Old configuration page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Configuration-%28old-up-to-2.0-RC5%29)
 
 # Dependencies
 This plugin depends on:
