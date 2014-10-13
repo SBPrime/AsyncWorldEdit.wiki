@@ -1,3 +1,5 @@
+For old configuration page definition go [here](https://github.com/SBPrime/AsyncWorldEdit/wiki/Configuration-%28old-up-to-2.0-RC5%29)
+
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit/wiki)
 
 # Rendering
