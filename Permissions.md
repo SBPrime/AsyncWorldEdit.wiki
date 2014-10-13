@@ -1,6 +1,4 @@
-The permissions are divided in to two groups: _admin_ and _user_. The first one is used for managing the plugin (configuration, jobs etc.), the second one is used to allow access to block drawing functions.
-
-[Old permission page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Permissions-%28old-up-to-AWE-2.0-RC5%29)
+The permissions contains information about all permission nodes used by AsyncWorldEdit 2.0.0 ([Old permission page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Permissions-%28old-up-to-AWE-2.0-RC5%29)). It is divided in to two groups: _admin_ and _user_. The first one is used for managing the plugin (configuration, jobs etc.), the second one is used to allow access to block drawing functions.
 
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit/wiki)
 
@@ -8,6 +6,8 @@ The permissions are divided in to two groups: _admin_ and _user_. The first one 
 * **AWE.user.jobs** - this node allows the use of **Jobs** command
 * **AWE.user.purge** - this node allows the use of **Purge** command
 * **AWE.user.cancel** - this node allows the use of **Cancel** command
+* **AWE.Groups.GroupName** - assigns the user to group _GroupName_. If a player has multiple group permission nodes the last one defined in the configuration file is used. If no group permission node is assigned the default group is used
+
 
 # Admin permissions
 Those permission nodes should by given only to administrators.
