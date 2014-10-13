@@ -39,6 +39,7 @@ Full API is on my todo list. For now you can send me feature requests and sugges
 
 # Permissions
 [Permissions page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Permissions)
+[Old permissions page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Permissions-%28old-up-to-AWE-2.0-RC5%29)
 
 # Configuration
 [Configuration page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Configuration)
