@@ -11,6 +11,30 @@ Display help for the plugin.
 **Sample:**
 
 _/awe help jobs_ - Display help for _jobs_ command.
+
+## **Reload**
+Reload the plugin configuration.
+
+**Permissions used by the command:** 
+* AWE.admin.reload
+
+**Usage:** Reload
+
+**Sample:**
+
+_/awe reload_ - Reload plugin configuration.
+
+**Since 2.0.0:**
+
+**Usage:** Reload [all|config|groups]
+* config - reload AsyncWorldEdit configuration, and message strings
+* groups - update he permission groups assigned to logged players (required if you changed _AWE.Groups.x_ permission node)
+* all - reloads the configuration and updates the permission groups
+
+**Sample:**
+
+_/awe reload config_ - Reload plugin configuration.
+
 ## **Jobs** 
 This command displays number of block queued on the player job list, the size of the queue, how fast are the block placed and how long it will take to place all queued blocks. If no parameter is given it displays information for current user.
 
