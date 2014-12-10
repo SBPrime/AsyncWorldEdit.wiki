@@ -58,12 +58,6 @@ Other optional dependencies:
 * **[PlotMe](http://dev.bukkit.org/bukkit-plugins/plotme/)**
 * **[BarAPI](http://dev.bukkit.org/bukkit-plugins/bar-api/)**
 
-# Like it? Test it!
-If you are interested in this plugin you can test it on Kyle's server:
-
-[![MC.DEADX.NET](http://static.planetminecraft.com/files/banner/331230_3.gif)](http://mc.deadx.net)
-MC.DEADX.NET
-
 # MCStats
 This plugin uses MCStats to gather statistics. It gathers only the standard stats gathered for most of MCStat's enabled plugins (for example: OS, Java version, CPU, country, plugin and server version). For details what exactly is gathered click on the graph below. To disable the stats you need to disable stats gathering for MCStats (set opt-out to true in plugins/PluginMetrics/config.yml). This disables all the stats gathering for all plugins that use the default MCStats.
 
@@ -76,7 +70,7 @@ Finally I would like to thank all the people that helped me with the plugin:
 
 * First of all I would like to thank **EDawg878** that took care of the plugin during my longer then expected absence...
 * Secondly I would like to thank **RulingKyle1496** for asking if I could extract the package rendering system from [MCPainter](http://dev.bukkit.org/server-mods/mcpainter/) to a new plugin what prompted me to make AWE...
-* Also I would like to thank **Lukeer31** for throwing ideas for new features and testing the plugin...
+* Also I would like to thank **Lukeer31** and **RulingKyle1496**  for throwing ideas for new features and testing the plugin...
 * Finall I would like to thank **Phudster** and **Magic** for checking the project documentation
 * I would also like to thank many other people that send me feedback on the plugin
 
