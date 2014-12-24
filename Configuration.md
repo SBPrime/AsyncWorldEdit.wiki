@@ -8,6 +8,12 @@ This section contains parameters for configuring the block placer.
 * **talk-interval** - how often the player should be informed of block placing progress (time in ticks = talk-interval * interval)
 * **queue-max-size** - maximum number of entries in AWE queue.
 
+# Dispatcher
+This section controls the task dispatcher. Since the dispatcher runs each tick it is important to configure it correctly.
+* **max-jobs** - maximum number of jobs the dispatcher can perform each run.
+* **max-idle-runs** - maximum number of idle runs before the dispatcher is stopped
+* **max-time** - maximum number of milliseconds the dispatcher can spend performing actions
+
 # Enabled Operations 
 This section contains the list of WorldEdit functions that are handled by AsyncWorldEdit.
 
@@ -44,11 +50,15 @@ This section contains the list of WorldEdit functions that are handled by AsyncW
 
 # Sample
     awe:
-      version: 2
+      version: 3
       rendering:
         interval: 15
         talk-interval: 10
         queue-max-size: 10000000
+      dispatcher:      
+        max-jobs: 2000
+        max-idle-runs: 200
+        max-time: 20
       checkVersion: true
       physicsFreez: true
       plotMeFixEnabled: true
