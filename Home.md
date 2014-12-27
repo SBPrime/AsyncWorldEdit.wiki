@@ -65,6 +65,18 @@ Thank you for using this plugin.
 
 [![Thank you!](http://api.mcstats.org/plugin-preview/AsyncWorldedit.png)](http://mcstats.org/plugin/AsyncWorldedit)
 
+# Project staff
+**Project author/Developer:** SBPrime
+
+**Tester:** PsychoNavigator
+
+**Former developer:** EDawg878
+
+**Former tester:** RulingKyle1496, Lukeer31
+
+**Former wiki author:** Phudster, Magic
+
+
 # Thank you
 Finally I would like to thank all the people that helped me with the plugin:
 
