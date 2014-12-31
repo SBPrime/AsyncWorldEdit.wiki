@@ -13,6 +13,21 @@ To install the plugin simply follow those steps:
 1. edit the config file
 1. restart server or do **/AWE reload**
 
+# Installation - Forge
+To install the plugin simply follow those steps:
+
+1. download **[WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)** and **[WorldEdit Forge](http://minecraft.curseforge.com/mc-mods/225608-worldedit)**
+ 1. install **WorldEdit** into plugins folder
+ 1. install **WorldEdit forge** into mods folder
+1. download **[AsyncWorldEdit](https://github.com/SBPrime/AsyncWorldEdit/releases)**
+ 1. install **AsyncWorldEditInjector** into mods folder (do not put it into the plugins folder!)
+ 1. install **AsyncWorldEdit** into plugins folder (do not put it into the mods folder!)
+1. to enable blocks loggin and blocks access control download [BlocksHub](https://github.com/SBPrime/BlocksHub/releases)
+1. restart server
+1. edit the config file
+1. restart server or do **/AWE reload**
+
+
 # Download
 Check the [release](https://github.com/SBPrime/AsyncWorldEdit/releases) page.
 
