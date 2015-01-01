@@ -1,5 +1,9 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit/wiki)
 ## AsyncWorldEdit 2.x
+* 2.1.1.
+ * Added missing WorldEdit operations to default config
+ * Changed ClassScanner filters
+ * Fixed class scanning of operations even if the first (top most parent) parent was detected as "not async"
 * 2.1.0.
  * Added forge/cauldron support (injector only!)
  * Better exception logging
