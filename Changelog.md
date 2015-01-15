@@ -1,5 +1,12 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit/wiki)
 ## AsyncWorldEdit 2.x
+* 2.1.3.
+ * Fixed dispatcher process condition
+* 2.1.2.
+ * Fixed entity creation handling
+ * Fixed error handling during job processing
+ * Added configuration options for force flush blocks number
+ * Added dispatcher configuration validation
 * 2.1.1.
  * Added missing WorldEdit operations to default config
  * Changed ClassScanner filters
