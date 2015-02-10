@@ -103,6 +103,7 @@
  * Fixed cuboid clipboard size set
  * Fixed version checking
  * Changed worldedit hook 
+## AsyncWorldEdit 1.0-RC
 * 1.0 RC7a
  * Migrated to GitHub API for version checking
 * 1.0 RC7
