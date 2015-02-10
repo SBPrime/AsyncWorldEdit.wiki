@@ -9,6 +9,7 @@ To install the plugin simply follow those steps:
  * If you are using WorldEdit 5.x you need to get AsyncWorldEdit 1.x
  * If you are using WorldEdit 6.x (nightly builds) you need to get AsyncWorldEdit 2.x
 1. to enable blocks loggin and blocks access control download [BlocksHub](https://github.com/SBPrime/BlocksHub/releases)
+1. if you are using PlotMe and want to enable the PlotMeFix put AsyncWorldEdit-PlotMe* in your plugins folder. Use the jar that's for your PlotMe version!
 1. restart server
 1. edit the config file
 1. restart server or do **/AWE reload**
@@ -23,6 +24,7 @@ To install the plugin simply follow those steps:
  1. install **AsyncWorldEditInjector** into mods folder (do not put it into the plugins folder!)
  1. install **AsyncWorldEdit** into plugins folder (do not put it into the mods folder!)
 1. to enable blocks loggin and blocks access control download [BlocksHub](https://github.com/SBPrime/BlocksHub/releases)
+1. if you are using PlotMe and want to enable the PlotMeFix put AsyncWorldEdit-PlotMe* in your plugins folder. Use the jar that's for your PlotMe version!
 1. restart server
 1. edit the config file
 1. restart server or do **/AWE reload**
