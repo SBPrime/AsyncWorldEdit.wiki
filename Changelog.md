@@ -1,5 +1,8 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit/wiki)
 ## AsyncWorldEdit 2.x
+* 2.1.5
+ * Project refactoring for API
+ * Extracted PlotMe fix to external plugins
 * 2.1.4.
  * Added synchronization for optimistic world operations
  * Fixed handling of changing regions
