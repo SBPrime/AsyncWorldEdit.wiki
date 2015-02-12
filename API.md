@@ -1,5 +1,11 @@
 On this page I'll provide information on the **AsyncWorldEdit API**.
 
+# Player management
+
+# The _World's_
+
+# The _EditSessionFactory_
+
 # The _EditSession's_
 
 When you are using _AsyncWorldEdit_ you have access to 5 types of **EditSessions**.
