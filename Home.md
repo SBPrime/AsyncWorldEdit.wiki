@@ -3,6 +3,7 @@ This plugin has only one function: eliminate the lag caused by the WorldEdit! Th
 
 # Installation
 [![Installation tutorial](http://img.youtube.com/vi/mTUIZFfu8uk/0.jpg)](http://www.youtube.com/watch?v=mTUIZFfu8uk)
+
 To install the plugin simply follow those steps:
 
 1. download and install [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)
