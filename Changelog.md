@@ -1,5 +1,15 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit/wiki)
 ## AsyncWorldEdit 2.x
+* 2.2.2
+ * Fixed the injector accessing private classes
+* 2.2.1
+ * Fixed task dispatcher freeze
+* 2.2.0
+ * New version of strings provider
+ * Fixed job cancel
+ * API extracted to package
+ * Added support for pause
+ * Progress display extracted to external bridge plugins
 * 2.1.5
  * Project refactoring for API
  * Extracted PlotMe fix to external plugins
