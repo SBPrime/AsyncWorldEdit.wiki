@@ -1,11 +1,21 @@
 [![Installation tutorial](http://img.youtube.com/vi/mTUIZFfu8uk/0.jpg)](http://www.youtube.com/watch?v=mTUIZFfu8uk)
 
 #Spigot
-
+## WorldEdit 5.x
 1. download and install [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)
-1. download the [plugin](https://github.com/SBPrime/AsyncWorldEdit/releases)
- * If you are using WorldEdit 5.x you need to get AsyncWorldEdit 1.x
- * If you are using WorldEdit 6.x (nightly builds) you need to get AsyncWorldEdit 2.x
+1. download the [plugin](https://github.com/SBPrime/AsyncWorldEdit/releases), you need to get v1.x
+1. put the AsyncWorldEdit.jar in the plugins directory
+1. to enable blocks loggin and blocks access control download [BlocksHub](https://github.com/SBPrime/BlocksHub/releases)
+1. if you are using PlotMe and want to enable the PlotMeFix put AsyncWorldEdit-PlotMe* in your plugins folder. Use the jar that's for your PlotMe version!
+1. restart server
+1. edit the config file
+1. restart server or do **/AWE reload**
+
+
+## WorldEdit 6.x
+1. download and install [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)
+1. download the [plugin](https://github.com/SBPrime/AsyncWorldEdit/releases), you need to get version 2.x
+1. put the AsyncWorldEdit.jar and AsyncWorldEditInjector.jar in the plugins directory
 1. to enable blocks loggin and blocks access control download [BlocksHub](https://github.com/SBPrime/BlocksHub/releases)
 1. if you are using PlotMe and want to enable the PlotMeFix put AsyncWorldEdit-PlotMe* in your plugins folder. Use the jar that's for your PlotMe version!
 1. restart server
@@ -13,6 +23,7 @@
 1. restart server or do **/AWE reload**
 
 # Forge (Cauldron 1.7.10)
+Only WorldEdit 6.x is supported.
 
 1. download **[WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)** and **[WorldEdit Forge](http://minecraft.curseforge.com/mc-mods/225608-worldedit)**
  1. install **WorldEdit** into plugins folder
