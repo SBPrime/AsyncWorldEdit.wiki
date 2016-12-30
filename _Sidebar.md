@@ -1,4 +1,5 @@
 ### [Home](https://github.com/SBPrime/AsyncWorldEdit/wiki)
+### [Installation](https://github.com/SBPrime/AsyncWorldEdit/wiki/Installation)
 ### [License](https://github.com/SBPrime/AsyncWorldEdit/wiki/License)
 ### [Spigot](https://www.spigotmc.org/resources/asyncworldedit.327/)
 ---
