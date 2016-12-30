@@ -15,7 +15,7 @@
 ## WorldEdit 6.x
 1. download and install [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)
 1. download the [plugin](https://github.com/SBPrime/AsyncWorldEdit/releases), you need to get version 2.x
-1. put the AsyncWorldEdit.jar and AsyncWorldEditInjector.jar in the plugins directory
+1. put the **AsyncWorldEdit** and **AsyncWorldEditInjector** in the plugins directory
 1. to enable blocks loggin and blocks access control download [BlocksHub](https://github.com/SBPrime/BlocksHub/releases)
 1. if you are using PlotMe and want to enable the PlotMeFix put AsyncWorldEdit-PlotMe* in your plugins folder. Use the jar that's for your PlotMe version!
 1. restart server
