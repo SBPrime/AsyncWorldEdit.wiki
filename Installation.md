@@ -12,7 +12,7 @@
 1. edit the config file
 1. restart server or do **/AWE reload**
 
-# Forge (Caulrdon 1.7.10)
+# Forge (Cauldron 1.7.10)
 
 1. download **[WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)** and **[WorldEdit Forge](http://minecraft.curseforge.com/mc-mods/225608-worldedit)**
  1. install **WorldEdit** into plugins folder
