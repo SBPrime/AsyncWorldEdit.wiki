@@ -1,4 +1,4 @@
-## AsyncWorldEdit 2.0-RC
+## [<---](https://github.com/SBPrime/AsyncWorldEdit/wiki/Changelog-1.x) **AsyncWorldEdit 2.0 RC** [--->](https://github.com/SBPrime/AsyncWorldEdit/wiki/Changelog-2.x)
 
 * 2.0-RC5
  * Updated to WorldEdit 3289-d8622fb 
