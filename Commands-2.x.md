@@ -18,14 +18,6 @@ Reload the plugin configuration.
 **Permissions used by the command:** 
 * AWE.admin.reload
 
-**Usage:** Reload
-
-**Sample:**
-
-_/awe reload_ - Reload plugin configuration.
-
-**Since 2.0.0:**
-
 **Usage:** Reload [all|config|groups]
 * config - reload AsyncWorldEdit configuration, and message strings
 * groups - update he permission groups assigned to logged players (required if you changed _AWE.Groups.x_ permission node)
