@@ -1,0 +1,1 @@
+For versions released before 2017 check [here](https://github.com/SBPrime/AsyncWorldEdit/wiki/License-%5Breleases-before-2017%5D) for license.
