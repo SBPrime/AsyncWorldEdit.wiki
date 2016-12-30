@@ -1,4 +1,4 @@
-## AsyncWorldEdit beta 0.x
+## <--- **AsyncWorldEdit beta 0.x** [--->](https://github.com/SBPrime/AsyncWorldEdit/wiki/Changelog-1.0-RC)
 
 * beta 0.5
  * Fixed world edit mask handling
