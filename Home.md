@@ -32,28 +32,11 @@ On a server that had 1g ram, approximately ~700m free, I managed to queue up to 
 
 Adding additional ram resulted in increase of the maximum number of queued blocks approximately by 1 500 000 blocks for each 500m of additional free ram. When I disabled the blocks freeze function I managed to queue additional 20% blocks, (1 800 000 for each additional 500m of free ram).
 
-
 # AsyncWorldEdit 2.x has lower BPS then in 1.x. Whats wrong?
 In AsyncWorldEdit 2.x I added a maximum time limit for blocks placing. This was introduced to optimize the plugin for low end machines. You need to remember that AsyncWorldEdit aims to limit the TPS drop not to make perform the operations as fast as possible. Therefore the default config is optimized to limit the TPS usage not the BPS. If you have a beefy machine or you can live with a small TPS drop you should optimize the config for your specs. If you want to have a steady BPS, like in version 1.x you should disable the time limit in the config file.
 
 # Plugin X stopped working after installing AWE
 My plugin hooks into WorldEdit's session factory, many other plugins do the same (mainly block loggers). The difference between my and other plugins is that my plugin makes sure its attached to WorldEdit's session factory. Since WorldEdit allows only one plugin to provide a session factory plugins that ust this feature of WorldEdit are in conflict and (probably) wont work properly. If you have a plugin that stopped working after installing AsyncWorldEdit and the plugin uses WorldEdit in some way send me a PM with the plugin name and version, I'll try to add a workaround into my plugin.
-
-# Plugin API
-Full API is on my todo list. For now you can send me feature requests and suggestions in this [github issue](https://github.com/SBPrime/AsyncWorldEdit/issues/29).
-
-# Commands
-[Commands page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Commands)
-
-# Permissions
-[Permissions page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Permissions)
-
-[Old permissions page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Permissions-%28old-up-to-AWE-2.0-RC5%29)
-
-# Configuration
-[Configuration page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Configuration)
-
-[Old configuration page](https://github.com/SBPrime/AsyncWorldEdit/wiki/Configuration-%28old-up-to-2.0-RC5%29)
 
 # Dependencies
 This plugin depends on:
