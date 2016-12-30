@@ -13,6 +13,6 @@
 ### [Lag](https://github.com/SBPrime/AsyncWorldEdit/wiki/Lag)
 ### [API](https://github.com/SBPrime/AsyncWorldEdit/wiki/API)
 ---
-#Old stuff (Up to 2.0-RC5)
-### [Permissions](https://github.com/SBPrime/AsyncWorldEdit/wiki/Permissions-%28old-up-to-AWE-2.0-RC5%29)
-### [Configuration](https://github.com/SBPrime/AsyncWorldEdit/wiki/Configuration-%28old-up-to-2.0-RC5%29)
+#Old stuff
+### [Permissions 2.0RC5](https://github.com/SBPrime/AsyncWorldEdit/wiki/Permissions-%28old-up-to-AWE-2.0-RC5%29)
+### [Configuration 2.0RC5](https://github.com/SBPrime/AsyncWorldEdit/wiki/Configuration-%28old-up-to-2.0-RC5%29)
