@@ -1,4 +1,4 @@
-## AsyncWorldEdit 1.0-RC
+## [<---](https://github.com/SBPrime/AsyncWorldEdit/wiki/Changelog-0.x) **AsyncWorldEdit 1.0 RC** [--->](https://github.com/SBPrime/AsyncWorldEdit/wiki/Changelog-1.x)
 
 * 1.0 RC7a
  * Migrated to GitHub API for version checking
