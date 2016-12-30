@@ -1,4 +1,4 @@
-## AsyncWorldEdit 3.x
+## [<---](https://github.com/SBPrime/AsyncWorldEdit/wiki/Changelog-2.x) **AsyncWorldEdit 3.x** --->
 
 * 3.4.7
  * Fixed TileEntities in DirectChunkAPI
