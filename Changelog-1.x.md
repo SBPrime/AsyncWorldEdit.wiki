@@ -1,4 +1,4 @@
-## AsyncWorldEdit 1.x
+## [<---](https://github.com/SBPrime/AsyncWorldEdit/wiki/Changelog-1.0-RC) **AsyncWorldEdit 1.x** [--->](https://github.com/SBPrime/AsyncWorldEdit/wiki/Changelog-2.0-RC)
 
 * 1.5
  * Fixed blocks get task not stopping correctly
