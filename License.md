@@ -38,6 +38,8 @@ conditions are met:
     terms or the entire license of the software as he sees fit.
 13. The original author of the software is allowed to sublicense the software
     or its parts using any license terms he sees fit.
+14. By contributing to this project you agree that your contribution falls under this 
+    license.
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
 ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
@@ -127,6 +129,8 @@ conditions are met:
     terms or the entire license of the software as he sees fit.
 12. The original author of the software is allowed to sublicense the software
     or its parts using any license terms he sees fit.
+13. By contributing to this project you agree that your contribution falls under this 
+    license.
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
 ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
