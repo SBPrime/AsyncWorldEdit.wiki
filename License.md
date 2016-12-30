@@ -148,7 +148,7 @@ General Public License. Therefore the classes:
 * com.sk89q.worldedit.command.SchematicCommands,
 * com.sk89q.worldedit.function.operation.Operations,
 
-do not fall under the terms of license from par. II.
+do not fall under the terms of license from par. I.
 
 License for mentioned classes:
 
