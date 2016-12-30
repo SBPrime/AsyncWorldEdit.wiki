@@ -1,3 +1,5 @@
+This is the license for all releases before 2017. For the current license see: here.
+
 # The AsyncWorldEdit
 ## I. Main license:
 
