@@ -2,7 +2,7 @@ For versions released before 2018 (versions up to 2.3.3) check [here](https://gi
 
 # The AsyncWorldEdit
 
-##I. Main license:
+## I. Main license:
 
 AsyncWorldEdit a performance improvement plugin for Minecraft WorldEdit plugin.
 
@@ -52,7 +52,7 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-##II. MetricsLite code license.
+## II. MetricsLite code license.
 
 This plugin contains MetricsLite code. That is released under different license
 then mentioned in par. I. Therefore it does not fall under the terms of license 
@@ -84,11 +84,11 @@ The views and conclusions contained in the software and documentation are those 
 authors and contributors and should not be interpreted as representing official policies,
 either expressed or implied, of anybody else.
 
-#The AsyncWorldEdit Injector
+# The AsyncWorldEdit Injector
 
 The following license terms apply only to the AsyncWorldEdit injector.
 
-##I. Main license:
+## I. Main license:
 
 AsyncWorldEdit a performance improvement plugin for Minecraft WorldEdit plugin.
 AsyncWorldEdit Injector a hack plugin that allows AsyncWorldEdit to integrate with
@@ -143,7 +143,7 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-##II. Modified WorldEdit code license.
+## II. Modified WorldEdit code license.
 This plugin contains modified WorldEdit code. That is released under GNU Lesser
 General Public License. Therefore the classes:
 * com.sk89q.worldedit.EditSession,
