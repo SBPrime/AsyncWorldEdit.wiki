@@ -1,4 +1,4 @@
-For versions released before 2017 check [here](https://github.com/SBPrime/AsyncWorldEdit/wiki/License-%5Breleases-before-2017%5D) for license.
+For versions released before 2018 (versions up to 2.3.3) check [here](https://github.com/SBPrime/AsyncWorldEdit/wiki/License-%5Breleases-before-2018%5D) for license.
 
 # The AsyncWorldEdit
 
@@ -19,7 +19,7 @@ modification, are permitted free of charge provided that the following
 conditions are met:
 
 1.  Redistributions of source code must retain the above copyright notice, this
-    list of conditions and the following disclaimer.
+    list of conditions and the following disclaimer,
 2.  Redistributions of source code, with or without modification, in any form
     other then free of charge is not allowed,
 3.  Redistributions of source code, with tools and/or scripts used to build the 
@@ -28,7 +28,7 @@ conditions are met:
     is not allowed,
 5.  Providing information of any sort (excluding information from the software page)
     on how to compile the software is not allowed,
-6.  Removal of the copy right code is not allowed,
+6.  Removal of the copy right code or changing how the project is build is not allowed,
 7.  You are allowed to build the software for your personal use,
 8.  You are allowed to build the software using a non public build server,
 9.  Redistributions in binary form in not allowed.
