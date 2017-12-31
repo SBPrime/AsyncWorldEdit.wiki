@@ -26,9 +26,10 @@ conditions are met:
     software is not allowed,
 4.  Redistributions of source code, with information on how to compile the software
     is not allowed,
-5.  Providing information of any sort (excluding information from the software page)
+5.  Redistributions of source code, with removed copy right code, changed how the
+    project is build or with information how to do this is not allowed,
+6.  Providing information of any sort (excluding information from the software page)
     on how to compile the software is not allowed,
-6.  Removal of the copy right code or changing how the project is build is not allowed,
 7.  You are allowed to build the software for your personal use,
 8.  You are allowed to build the software using a non public build server,
 9.  Redistributions in binary form in not allowed.
