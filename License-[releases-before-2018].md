@@ -1,4 +1,4 @@
-This is the license for all releases before 2017. For the current license see: [here](https://github.com/SBPrime/AsyncWorldEdit/wiki/License).
+This is the license for all releases before 2018. For the current license see: [here](https://github.com/SBPrime/AsyncWorldEdit/wiki/License).
 
 # The AsyncWorldEdit
 ## I. Main license:
