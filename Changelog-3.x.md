@@ -1,5 +1,33 @@
 ## [<---](https://github.com/SBPrime/AsyncWorldEdit/wiki/Changelog-2.x) **AsyncWorldEdit 3.x** --->
 
+* 3.5.2
+  * Added support for restore
+  * Updated WorldEdit dependency to v6.1.9
+  * Updated Injector 
+* 3.5.1
+  * fixed paperspigot compatibility
+  * added API to disable async mode for edit session
+  * added options to automatically disable async mode for API calls, console commands and unknown player commands. 
+* 3.5.0
+  * Migration to maven
+  * Fixed version checker
+  * Added time for how long the WorldEdit player session is kept
+  * Added time for how long the undo is kept
+  * Added automatic undo cleanup 
+* 3.4.11
+  * Direct chunk Minecraft 1.12.x compatibility fix
+* 3.4.10
+  * Added DirectChunkAPI support for Minecraft 1.12 (v1.12r1) API. 
+* 3.4.9
+  * Added events API based on the WorldEdit event bus
+  * New API v2.0.6
+  * New stack and move commands that support masks
+  * Fixed block black list override
+  * Fixed regen skipping block
+  * Fixed regen causing "error performing fast operation"
+  * Fixed minor compatibility bug for WorldEdit v6.1.7
+* 3.4.8
+  * Added support for skylight in DirectChunkAPI
 * 3.4.7
   * Fixed TileEntities in DirectChunkAPI
   * Fixed getClassScannerOptions on main bukkit class returning null
