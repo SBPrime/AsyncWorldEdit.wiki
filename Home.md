@@ -23,7 +23,7 @@ The enables logging of blocks placed by WorldEdit and can enforce block access. 
 
 New loggers and new access control plugins are going to by added directly to BlocksHub plugin.
 
-#How many blocks can I queue?
+# How many blocks can I queue?
 All tests ware done in a controlled environment. Using the official spigot, only AWE and WE ware installed and there was 1 player on the server. The AWE config was not changed.
 
 On a minimum server (512m) free memory ~200m I managed to queue up to 1 000 000 blocks. But after the queue reached 500 000 blocks TPS started to dropped drastically because of the garbage collector. Therefore I do not recommend to queue more then 500 000 blocks on a server that has 200m free ram.
